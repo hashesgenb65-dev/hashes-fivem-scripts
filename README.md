@@ -1,0 +1,23 @@
+# hashes-fivem-scripts
+
+FiveM resources by hashes, built with server-side validation in mind.
+
+## Resources
+
+| Resource | Description | Frameworks |
+|---|---|---|
+| `hashes_template` | Starter resource showing a protected server event (cooldown + distance check) | Standalone |
+
+## Install
+
+1. Copy the resource folder from `resources/` into your server's `resources/` directory.
+2. Add `ensure hashes_template` to your `server.cfg`.
+3. Edit the resource's `config.lua` to fit your server.
+
+## Security approach
+
+- The client only requests an action. The server decides whether it is allowed.
+- Every server event checks the caller, a cooldown, and the player's position.
+- Rewards are granted on the server only.
+
+Copyright (c) 2026 hashes. All rights reserved.
