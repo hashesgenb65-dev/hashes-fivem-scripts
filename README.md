@@ -8,6 +8,7 @@ FiveM resources by hashes, built with server-side validation in mind.
 |---|---|---|
 | `hashes_template` | Starter resource showing a protected server event (cooldown + distance check) | Standalone |
 | `hashes_delivery` | Delivery job with server-validated start and completion | Qbox, QBCore, ESX, standalone |
+| `hashes_guard` | Server-side guard for net events: rate limits, argument checks, position and permission checks | Any framework |
 
 ## Install
 
