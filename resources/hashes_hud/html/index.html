@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>hashes_hud</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="root" class="hidden">
+        <div id="location" class="panel">
+            <span id="heading">N</span>
+            <span id="street"></span>
+            <span id="zone"></span>
+        </div>
+
+        <div id="status" class="panel">
+            <div class="bar">
+                <span class="label">HP</span>
+                <div class="track"><div id="health" class="fill health"></div></div>
+            </div>
+            <div class="bar">
+                <span class="label">AR</span>
+                <div class="track"><div id="armor" class="fill armor"></div></div>
+            </div>
+        </div>
+
+        <div id="vehicle" class="panel hidden">
+            <span id="speed">0</span>
+            <span id="unit">km/h</span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

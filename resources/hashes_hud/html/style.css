@@ -1,0 +1,55 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    background: transparent;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    color: #e8f1ff;
+    overflow: hidden;
+}
+
+.hidden { display: none !important; }
+
+.panel {
+    position: absolute;
+    background: rgba(12, 18, 36, 0.72);
+    border: 1px solid rgba(120, 200, 255, 0.25);
+    border-radius: 10px;
+    padding: 10px 14px;
+}
+
+#location {
+    top: 24px;
+    left: 24px;
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+    font-size: 15px;
+}
+
+#heading { font-weight: 700; color: #4fd1e6; min-width: 26px; }
+#zone { opacity: 0.7; }
+
+#status {
+    bottom: 24px;
+    left: 24px;
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.bar { display: flex; align-items: center; gap: 10px; }
+.label { font-size: 12px; font-weight: 700; width: 20px; opacity: 0.8; }
+.track { flex: 1; height: 8px; background: rgba(255, 255, 255, 0.12); border-radius: 4px; overflow: hidden; }
+.fill { height: 100%; width: 0; border-radius: 4px; transition: width 0.25s ease; }
+.health { background: linear-gradient(90deg, #ff5f7e, #ff9a5f); }
+.armor { background: linear-gradient(90deg, #4fd1e6, #7a8cff); }
+
+#vehicle {
+    bottom: 24px;
+    right: 24px;
+    text-align: right;
+}
+
+#speed { font-size: 34px; font-weight: 700; }
+#unit { font-size: 13px; opacity: 0.7; margin-left: 4px; }

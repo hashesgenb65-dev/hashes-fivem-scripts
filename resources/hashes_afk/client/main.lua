@@ -1,0 +1,5 @@
+RegisterNetEvent('hashes_afk:client:warn', function(seconds)
+    BeginTextCommandThefeedPost('STRING')
+    AddTextComponentSubstringPlayerName(('You look AFK. Move within %d seconds to stay in the server.'):format(seconds))
+    EndTextCommandThefeedPostTicker(true, true)
+end)

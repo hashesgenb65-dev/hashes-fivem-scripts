@@ -9,6 +9,9 @@ FiveM resources by hashes, built with server-side validation in mind.
 | `hashes_template` | Starter resource showing a protected server event (cooldown + distance check) | Standalone |
 | `hashes_delivery` | Delivery job with server-validated start and completion | Qbox, QBCore, ESX, standalone |
 | `hashes_guard` | Server-side guard for net events: rate limits, argument checks, position and permission checks | Any framework |
+| `hashes_afk` | Kicks idle players using server-side position checks, with a warning first | Any framework |
+| `hashes_logs` | Discord webhook logging for joins, leaves and chat, plus an export for other resources | Any framework |
+| `hashes_hud` | Minimal NUI HUD: health, armor, speed, street and compass | Any framework |
 
 ## Install
 
